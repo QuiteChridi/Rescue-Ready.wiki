@@ -23,6 +23,7 @@ Software Quality
 ## O4 High code quality, i.e., high reusability, modifiability, and modularity.
 ## O5 Documentation of the software test process, e.g., unit tests, component tests, and integration tests.
 Design Principles
+[Test Documentation](Tests)
 ## O6 The web interface shall be highly usable.
 - Best practices or heuristics, like Nielsen’s 10 criteria, are considered.
 - Concrete design decisions that follow the chosen best practice or heuristic are documented.
