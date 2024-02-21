@@ -14,5 +14,6 @@ It also needs the AbstractUserFactory and the AbstractHighscoreFactory to save t
 ## Inventory Controller
 ![ClassDiagram-InventoryController.drawio](uploads/19b22a33c6dc93401da1301a7265f238/ClassDiagram-InventoryController.drawio.png)
 The Inventory Controller is responsible for managing a Players Inventory i.e. owned Coins and Jokers, as well as rendering the Shop Page therefore it needs the AbstractJokerFactory as well as the AbstractUserFactory
-## Profile Controller![ClassDiagram-ProfileController.drawio](uploads/fe41508dd67a37f54b8c535b865ed6dc/ClassDiagram-ProfileController.drawio.png)
+## Profile Controller
+![ClassDiagram-ProfileController.drawio](uploads/fe41508dd67a37f54b8c535b865ed6dc/ClassDiagram-ProfileController.drawio.png)
 The Profile Controller renders User Profiles and manages the Changes to User Data on the Profile page. Since the score is also shown on the Profile, it depends on the AbsctractHighscoreFactory 
