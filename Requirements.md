@@ -19,8 +19,8 @@ Each fulfilled optional requirement has to be documented in the wiki. For exampl
 Software Quality
 ~~## O1 Documentation of the requirements engineering process using a vision and scope document.~~
 ## O2 Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.
-[Class Diagrams](Requirements/Class-Diagrams)
-[Entity-Relationship Diagram](ER-Diagram)
+- [Class Diagrams](Requirements/Class-Diagrams)
+- [Entity-Relationship Diagram](ER-Diagram)
 ## O3 Application documentation, i.e., a user manual and JavaDoc code documentation.
 ## O4 High code quality, i.e., high reusability, modifiability, and modularity.
 ## O5 Documentation of the software test process, e.g., unit tests, component tests, and integration tests.
