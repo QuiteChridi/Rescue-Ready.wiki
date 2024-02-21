@@ -17,9 +17,7 @@ Optional Requirements
 Each fulfilled optional requirement has to be documented in the wiki. For example, which best practices or heuristics have been considered and where they have been implemented in the application (O6).
 
 Software Quality
-## O1 Documentation of the requirements engineering process using a vision and scope document.
-- The vision and scope document shall assume a real product with real target audience.
-- The vision and scope document shall not be addressed to the examiners as target group.
+~~## O1 Documentation of the requirements engineering process using a vision and scope document.~~
 ## O2 Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.
 ## O3 Application documentation, i.e., a user manual and JavaDoc code documentation.
 ## O4 High code quality, i.e., high reusability, modifiability, and modularity.
@@ -39,6 +37,5 @@ Social Interaction
 Extended Gameplay Features
 ## O10 Game mechanics extension 1
 ## O11 Game mechanics extension 2
-## O12 Game mechanics extension 3
+~~## O12 Game mechanics extension 3~~
 ## O13 Author interface extension 1
-Note: Extended gameplay features can be chosen by every team individually. However, they should match the extent of other optional requirements. Make use of the discussion sessions during the block course to present and adjust your suggestions with the lecturers. Unreviewed suggestions are not guaranteed to be rewarded with the full 5 points (if done correctly).
