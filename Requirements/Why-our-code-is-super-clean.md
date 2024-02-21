@@ -1,4 +1,3 @@
-# Clean Code Documentation
 The SOLID principles have been used to ensure high code quality, modularity and reusability. 
 
 ## Dependency Inversion
