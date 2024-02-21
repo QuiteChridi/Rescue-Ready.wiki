@@ -16,8 +16,8 @@ Its purpose is to impart knowledge about a certain topic, e.g., an HCI topic.
 Optional Requirements
 Each fulfilled optional requirement has to be documented in the wiki. For example, which best practices or heuristics have been considered and where they have been implemented in the application (O6).
 
-Software Quality
-~~## O1 Documentation of the requirements engineering process using a vision and scope document.~~
+# Optional Requirements (11/13)
+## ~~O1 Documentation of the requirements engineering process using a vision and scope document.~~
 ## O2 Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.
 - [Class Diagrams](Requirements/Class-Diagrams)
 - [Entity-Relationship Diagram](Requirements/ER-Diagram)
@@ -40,5 +40,5 @@ Social Interaction
 Extended Gameplay Features
 ## O10 Game mechanics extension 1
 ## O11 Game mechanics extension 2
-~~## O12 Game mechanics extension 3~~
+## ~~O12 Game mechanics extension 3~~
 ## O13 Author interface extension 1
