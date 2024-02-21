@@ -1,5 +1,5 @@
 # Clean Code Documentation
-
+The SOLID principles have been used to ensure high code quality, modularity, 
 ## Dependency Inversion
 The dependency Inversion principle has been used to ensure, that the controllers do not depend upon the models. Each Class inside the models package implements one or multiple abstractions defined at the controllers package
 
