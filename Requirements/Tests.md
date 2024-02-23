@@ -1,15 +1,14 @@
-# Test Documentation
-The two most important parts of the Application have been thoroughly tested. Those two parts being the Log in system and the serious game mechanic i.e. the quiz. Those have been chosen since they are explicitely specified in the mandatory requirements.
+Various parts of the Application have been tested. We chose to test parts that are critical as well as parts that were identified as easy points of failure. 
 
 ## Unit Tests
-For the Unit tests we chose to add tests for the UserFactory as well as the Quiz Factory since all factories are pretty similar, with the UserFactory being the most complicated one. The tests use an inMemory database and therefore require no connection to the university network.
+As for the Unit tests we chose to add tests for the UserFactory as well as the Highscore Factory since all factories are pretty similar, with the UserFactory being the most complicated one. The tests use an inMemory database and therefore require no connection to the university network. The Implementation of Highscore is also tested.
 - The tests are located at tests/models/
 
-We also added Unit tests for the LoginController and the Quiz Controller since those accompany the before mentioned factories to form the central game mechanic and the log in system. 
+We also added Unit tests for the LoginController and the ProfileController.
 - The tests are located at tests/controllers/
 
 ## Component Tests
-Our component Tests aim to test all possible requests directed at the ProfileController and the QuizController. 
+Our component Tests aim to test the two most important features, being the Log in funcitonality and the serious game mechanic
 
 The key difference between those thests and the Unit tests is, that they use a real Application environment, therefore those tests cannot be run without a connection to the university network.
 
