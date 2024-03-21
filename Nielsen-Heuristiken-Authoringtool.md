@@ -1,11 +1,11 @@
 ## **1. Sichtbarkeit des Systemstatus**
 
-Die Anwendung steigert die Nutzerfreundlichkeit durch klare visuelle Signale. Eine hervorgehobene blaue Umrandung signalisiert die Auswahl eines Textfeldes und bestätigt damit dem Benutzer, dass es aktiv ist. Dieses direkte Feedback ist essenziell, um den aktuellen Stand innerhalb des Nutzungsprozesses zu vermitteln, minimiert Fehler und stärkt das Gefühl der Kontrolle.
+Die Anwendung steigert die Nutzerfreundlichkeit durch klare visuelle Signale. Eine hervorgehobene blaue Umrandung signalisiert die Auswahl eines Textfeldes und bestätigt damit dem Benutzer, dass es aktiv ist. Dieses direkte Feedback ist wichtig, um den aktuellen Stand innerhalb des Nutzungsprozesses zu vermitteln, minimiert Fehler und stärkt das Gefühl der Kontrolle
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8843e402-2552-43f5-8c59-076a191fe4d8/39f81dca-1aae-4260-a956-9804fbab6178/Untitled.png)
+![1.1](uploads/dfd6b23454ff3593791a6b02316ad060/1.1.JPG)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8843e402-2552-43f5-8c59-076a191fe4d8/c14e1431-1596-4180-80fc-c19dd509e85b/Untitled.png)
+![1.2](uploads/26fc91a56ff7c394c0d0a1a0e204cd7a/1.2.JPG)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/8843e402-2552-43f5-8c59-076a191fe4d8/ff0c6ea3-2a84-4eba-945c-7075b2c75cbe/Untitled.png)
+![1.3](uploads/6cec6a4690473a98fcd0d302421982b9/1.3.JPG)
 
 ## **4. Konsistenz und Standards**
