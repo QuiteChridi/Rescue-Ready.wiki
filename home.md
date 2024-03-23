@@ -63,9 +63,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Christoph, Moritz, Nicolas</td>
 <td>
 
 </td>
@@ -120,7 +118,7 @@
 
 * [x]  
 </td>
-<td>Anton, Christoph, Mortiz, Nicolas </td>
+<td>Anton, Christoph, Mortiz, Nicolas</td>
 <td>
 
 </td>
