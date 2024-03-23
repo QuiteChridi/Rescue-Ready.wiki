@@ -22,9 +22,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Whole team</td>
 <td>
 
 </td>
@@ -37,9 +35,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Whole team</td>
 <td>
 
 </td>
@@ -82,9 +78,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Christoph, Nicolas, Jannis</td>
 <td>
 
 </td>
@@ -97,9 +91,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Anton, Moritz</td>
 <td>
 
 </td>
@@ -128,9 +120,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Anton, Christoph, Mortiz, Nicolas </td>
 <td>
 
 </td>
@@ -162,9 +152,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Christoph</td>
 <td>
 
 </td>
@@ -180,9 +168,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Christoph</td>
 <td>
 
 </td>
@@ -198,9 +184,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Moritz</td>
 <td>
 
 </td>
@@ -216,9 +200,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Anton, Moritz</td>
 <td>
 
 </td>
@@ -265,9 +247,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Nicolas</td>
 <td>
 
 </td>
@@ -283,9 +263,7 @@
 
 * [x]  
 </td>
-<td>
-
-</td>
+<td>Christoph</td>
 <td>
 
 </td>
