@@ -1,4 +1,4 @@
-Die Chatfunktion in "RescueReady" ermöglicht es Nutzern, mit Freunden in Echtzeit zu kommunizieren. Nachdem ein Nutzer auf der Freundesliste den Chat-Button neben einem Freundesnamen klickt, öffnet sich ein Chatfenster. 
+Die Chatfunktion in "RescueReady" ermöglicht es Nutzern, mit Freunden in Echtzeit zu kommunizieren. Nachdem ein Nutzer auf der Freundesliste den Chat-Button neben einem Freundesnamen klickt, öffnet sich ein Chatfenster.
 
 ![Bildschirmfoto 2024-03-23 um 15.13.19.png](uploads/444dca8bc02706cf1042bdcafe9fc009/Bildschirmfoto_2024-03-23_um_15.13.19.png){width="506" height="229"}
 
