@@ -1,5 +1,8 @@
-# Mandatory Requirements
+# How to start the Application
+## Web Interface 
+## Authors Interface
 
+# Mandatory Requirements
 ## M1 All applications have to be runnable without modifications by the supervisors.
 - See application
 ## M2 The final Group Member Evaluation online form has to be filled out by every team member before the hand over submission deadline.
