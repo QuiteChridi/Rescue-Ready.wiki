@@ -29,9 +29,7 @@
 - Concrete design decisions that follow the chosen best practice or heuristic are documented.
 - Screenshots showcasing concrete examples from the applications are required to illustrate design decisions.
 ## O7 The authors’ interface shall be highly usable.
-- Best practices or heuristics, like Nielsen’s 10 criteria, are considered.
-- Concrete design decisions that follow the chosen best practice or heuristic are documented.
-- Screenshots showcasing concrete examples from the applications are required to illustrate design decisions.
+[Nielsen_Heuristiken_Authoringtool.pdf](uploads/e4b580f9ea2be5d4562ae3a78fe23bb5/Nielsen_Heuristiken_Authoringtool.pdf)
 Social Interaction
 ## O8 Users can become friends and friends can view theirs friends’ profile page.
 ## O9 Friends can send each other messages.
