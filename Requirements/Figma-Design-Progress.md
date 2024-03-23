@@ -1,9 +1,9 @@
-Anfängliche Design Überlegungen
+**Anfängliche Design Überlegungen**
 
 ![Screenshot__406_](uploads/820de3dfbda631c37e7fa4eb7bd343c2/Screenshot__406_.png)
 
 
-Fortgeschrittenes Design
+**Fortgeschrittenes Design**
 
-![Screenshot__408_](uploads/8269411711937e548e1762b7e0dbb77d/Screenshot__408_.png)
-![Screenshot__409_](uploads/643f813ad047a2bd4d6685998aff4a94/Screenshot__409_.png)
+![Screenshot__410_](uploads/286b19011865dc8442de71a6d6f135b5/Screenshot__410_.png)
+![Screenshot__411_](uploads/3750486ec14c6e41fe4328b528e21d82/Screenshot__411_.png)
