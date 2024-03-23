@@ -2,7 +2,7 @@
 
 * These images showcase the initial stages of our design journey. As our process unfolded, you'll notice how we expanded upon these ideas, refining and evolving them into more intricate and polished concepts
 
-![Screenshot__406\<span data-escaped-char\>\_\</span\>](uploads/820de3dfbda631c37e7fa4eb7bd343c2/Screenshot__406_.png)
+![Screenshot__406_](uploads/b749775d27bcc7335acffab7d970391d/Screenshot__406_.png)
 
 # **Continued and conclusive design development**
 
