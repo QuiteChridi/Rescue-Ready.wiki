@@ -198,7 +198,7 @@
 
 * [x]  
 </td>
-<td>Moritz</td>
+<td>Christoph, Moritz</td>
 <td>
 
 </td>
