@@ -1,1 +1,1 @@
-![ER-Diagram](uploads/7ef326a8942278f53e3a1814e4a96c73/ER-Diagram.JPG)
+![ER-Diagram](uploads/1139a860a2fe9c98ed01922deec160fc/ER-Diagram.png)
