@@ -23,7 +23,7 @@
 ## O4 High code quality, i.e., high reusability, modifiability, and modularity.
 - [Documentation of Code Quality](Requirements/Why our code is super clean)
 ## O5 Documentation of the software test process, e.g., unit tests, component tests, and integration tests.
-[Test Documentation](Requirements/Tests)
+- [Test Documentation](Requirements/Tests)
 ## O6 The web interface shall be highly usable.
 - [Nielsen Heuristiken Rescue Ready](uploads/2ea524814a9ac6989de016b2b1fc8fb4/Nielsen_Heuristiken_Rescue_Ready.pdf)
 ## O7 The authors’ interface shall be highly usable.
