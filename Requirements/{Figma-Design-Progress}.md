@@ -1,2 +1,0 @@
-Anfängliche Design Überlegungen
-![Screenshot__406_](uploads/820de3dfbda631c37e7fa4eb7bd343c2/Screenshot__406_.png)
