@@ -1,12 +1,15 @@
 # How to start the Application
 
 ## Web Interface
+
 **Prerequisites**
+
 - Connection to the Network of the University of Würzburg (mandatory)
 - IntelliJ IDEA (recommended)
 - SDK - Amazon Coretto version 11.0.21 (recommended)
 
 **How to start**
+
 1. clone the /01-group/play-server/repository
 2. open the Project using IntelliJ IDEA
 3. Select "Import project from external model" then select "sbt"
@@ -233,6 +236,7 @@
 </td>
 <td>
 
+[Friends](https://gitlab2.informatik.uni-wuerzburg.de/hci/teaching/sopra/student-material/ws23/01-group/play-server/-/wikis/Requirements/Friends)
 </td>
 </tr>
 <tr>
