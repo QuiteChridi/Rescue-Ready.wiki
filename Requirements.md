@@ -25,7 +25,7 @@
 ## O5 Documentation of the software test process, e.g., unit tests, component tests, and integration tests.
 [Test Documentation](Requirements/Tests)
 ## O6 The web interface shall be highly usable.
-[Nielsen Heuristiken Rescue Ready](uploads/2ea524814a9ac6989de016b2b1fc8fb4/Nielsen_Heuristiken_Rescue_Ready.pdf)
+- [Nielsen Heuristiken Rescue Ready](uploads/2ea524814a9ac6989de016b2b1fc8fb4/Nielsen_Heuristiken_Rescue_Ready.pdf)
 ## O7 The authors’ interface shall be highly usable.
 - [Nielsen Heuristiken Authoringtool](uploads/e4b580f9ea2be5d4562ae3a78fe23bb5/Nielsen_Heuristiken_Authoringtool.pdf)
 ## O8 Users can become friends and friends can view theirs friends’ profile page.
