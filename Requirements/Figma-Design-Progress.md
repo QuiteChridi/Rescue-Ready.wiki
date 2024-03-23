@@ -7,5 +7,6 @@
 # **Continued and conclusive design development**
 
 * As our development progressed, we introduced new pages that required thoughtful design integration while also revamping existing ones. This effort resulted in a cohesive and clean design that leaves a lasting impression across all our sites
-
-## ![Screenshot__410\<span data-escaped-char\>\_\</span\>](uploads/286b19011865dc8442de71a6d6f135b5/Screenshot__410_.png) ![Screenshot__411\<span data-escaped-char\>\_\</span\>](uploads/3750486ec14c6e41fe4328b528e21d82/Screenshot__411_.png)
+* 
+![Screenshot__412_](uploads/2c07cac2a0c3b25e172fb790735dcd7f/Screenshot__412_.png)
+![Screenshot__413_](uploads/e00e9269761f7e21c750f4ccd5440896/Screenshot__413_.png)
