@@ -39,3 +39,4 @@
 - [Joker](Requirements/Game Mechanic Extension 2)
 ## ~~O12 Game mechanics extension 3~~
 ## O13 Author interface extension 1
+- [Stats-Tab](Stats-Tab)
