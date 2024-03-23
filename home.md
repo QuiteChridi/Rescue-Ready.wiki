@@ -92,7 +92,7 @@
 
 * [x]  
 </td>
-<td>Christoph, Nicolas, Jannis</td>
+<td>Christoph, Jannis, Nicolas </td>
 <td>
 
 </td>
