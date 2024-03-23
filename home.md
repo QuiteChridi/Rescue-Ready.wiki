@@ -26,7 +26,7 @@
 <tr>
 <th>Nummer</th>
 <th>Beschreibung</th>
-<th>bearbeitet</th>
+<th>Bearbeitet</th>
 <th>Verantwortliche/r</th>
 <th>Bewertung</th>
 <th>Links</th>
