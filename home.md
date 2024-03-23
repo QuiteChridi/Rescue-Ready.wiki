@@ -4,7 +4,7 @@
 
 ## Authors Interface
 
-### Funktionen
+### Requirements
 
 <table>
 <tr>
@@ -152,6 +152,7 @@
 </td>
 <td>
 
+[Manual](https://gitlab2.informatik.uni-wuerzburg.de/hci/teaching/sopra/student-material/ws23/01-group/play-server/-/wikis/Requirements/Manual)
 </td>
 </tr>
 <tr>
@@ -254,6 +255,7 @@
 </td>
 <td>
 
+[Chat](https://gitlab2.informatik.uni-wuerzburg.de/hci/teaching/sopra/student-material/ws23/01-group/play-server/-/wikis/Requirements/Chat)
 </td>
 </tr>
 <tr>
