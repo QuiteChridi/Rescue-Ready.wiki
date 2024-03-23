@@ -214,7 +214,7 @@
 
 * [x]  
 </td>
-<td>Jannis</td>
+<td>Jannis, Nicolas</td>
 <td>
 
 </td>
