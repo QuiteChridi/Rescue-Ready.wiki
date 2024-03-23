@@ -1,27 +1,296 @@
 # How to start the Application
-## Web Interface 
+
+## Web Interface
+
 ## Authors Interface
 
 ### Funktionen
 
-| Nummer | Beschreibung                                                                               | bearbeitet               | Verantwortliche/r | Bewertung | Links |
-|--------|-------------------------------------------------------------------------------------------|--------------------------|-------------------|-----------|-------|
-| M1     | All applications have to be runnable without modifications by the supervisors.            | <ul><li>- [X] </li></ul> |                   |           | See application |
-| M2     | The final Group Member Evaluation online form has to be filled out by every team member before the hand over submission deadline. | <ul><li>- [X] </li></ul> |                   |           |  |
-| M3     | A web interface allows users to create accounts and to log in.                            | <ul><li>- [X] </li></ul> |                   |           | See application |
-| M4     | Logged in users can play a serious game.                                                  | <ul><li>- [X] </li></ul> |                   |           | See application |
-| M5     | All user data, all data necessary for the game mechanics, and the meaningful rewards are saved in and retrieved from a database. | <ul><li>- [X] </li></ul> |                   |           | See application |
-| M6     | A JavaFX interface allows authors to manage, i.e., create, read, update, and delete user data and all game objects managed in the database. | <ul><li>- [X] </li></ul> |                   |           | See "01-group/authoring-tool" repository |
-| M7     | A short (1-2 min) video showcases both the serious game’s as well as the authoring tool’s features. | <ul><li>- [X] </li></ul> |                   |           | [Video](Requirements/Video) |
-| O2     | Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database. | <ul><li>- [X] </li></ul> |                   |           | [Class Diagrams](Requirements/Class-Diagrams), [Entity-Relationship Diagram](Requirements/ER-Diagram), [Figma Design Progress](Requirements/Figma Design Progress) |
-| O3     | Application documentation, i.e., a user manual and JavaDoc code documentation.            | <ul><li>- [X] </li></ul> |                   |           |  |
-| O4     | High code quality, i.e., high reusability, modifiability, and modularity.                 | <ul><li>- [X] </li></ul> |                   |           | [Documentation of Code Quality](Requirements/Why our code is super clean) |
-| O5     | Documentation of the software test process, e.g., unit tests, component tests, and integration tests. | <ul><li>- [X] </li></ul> |                   |           | [Test Documentation](Requirements/Tests) |
-| O6     | The web interface shall be highly usable.                                                  | <ul><li>- [X] </li></ul> |                   |           | [Nielsen Heuristiken Rescue Ready](uploads/2ea524814a9ac6989de016b2b1fc8fb4/Nielsen_Heuristiken_Rescue_Ready.pdf) |
-| O7     | The authors’ interface shall be highly usable.                                             | <ul><li>- [X] </li></ul> |                   |           | [Nielsen Heuristiken Authoringtool](uploads/e4b580f9ea2be5d4562ae3a78fe23bb5/Nielsen_Heuristiken_Authoringtool.pdf) |
-| O8     | Users can become friends and friends can view theirs friends’ profile page.               | <ul><li>- [X] </li></ul> |                   |           |  |
-| O9     | Friends can send each other messages.                                                     | <ul><li>- [X] </li></ul> |                   |           |  |
-| O10    | Game mechanics extension 1                                                                | <ul><li>- [X] </li></ul> |                   |           | [Timer](Requirements/Game Mechanic Extension 1) |
-| O11    | Game mechanics extension 2                                                                | <ul><li>- [X] </li></ul> |                   |           | [Joker](Requirements/Game Mechanic Extension 2) |
+<table>
+<tr>
+<th>Nummer</th>
+<th>Beschreibung</th>
+<th>bearbeitet</th>
+<th>Verantwortliche/r</th>
+<th>Bewertung</th>
+<th>Links</th>
+</tr>
+<tr>
+<td>M1</td>
+<td>All applications have to be runnable without modifications by the supervisors.</td>
+<td>
 
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>See application</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>The final Group Member Evaluation online form has to be filled out by every team member before the hand over submission deadline.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>A web interface allows users to create accounts and to log in.</td>
+<td>
+
+* [x]  
+</td>
+<td>Jannis</td>
+<td>
+
+</td>
+<td>See application</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>Logged in users can play a serious game.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>See application</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>All user data, all data necessary for the game mechanics, and the meaningful rewards are saved in and retrieved from a database.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>See application</td>
+</tr>
+<tr>
+<td>M6</td>
+<td>A JavaFX interface allows authors to manage, i.e., create, read, update, and delete user data and all game objects managed in the database.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>See "01-group/authoring-tool" repository</td>
+</tr>
+<tr>
+<td>M7</td>
+<td>A short (1-2 min) video showcases both the serious game’s as well as the authoring tool’s features.</td>
+<td>
+
+* [x]  
+</td>
+<td>Whole team</td>
+<td>
+
+</td>
+<td>
+
+[Video](Requirements/Video)
+</td>
+</tr>
+<tr>
+<td>O2</td>
+<td>Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Class Diagrams](Requirements/Class-Diagrams), [Entity-Relationship Diagram](Requirements/ER-Diagram), [Figma Design Progress](Requirements/Figma%20Design%20Progress)
+</td>
+</tr>
+<tr>
+<td>O3</td>
+<td>Application documentation, i.e., a user manual and JavaDoc code documentation.</td>
+<td>
+
+* [x]  
+</td>
+<td>Jannis</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>O4</td>
+<td>High code quality, i.e., high reusability, modifiability, and modularity.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Documentation of Code Quality](Requirements/Why%20our%20code%20is%20super%20clean)
+</td>
+</tr>
+<tr>
+<td>O5</td>
+<td>Documentation of the software test process, e.g., unit tests, component tests, and integration tests.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Test Documentation](Requirements/Tests)
+</td>
+</tr>
+<tr>
+<td>O6</td>
+<td>The web interface shall be highly usable.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Nielsen Heuristiken Rescue Ready](uploads/2ea524814a9ac6989de016b2b1fc8fb4/Nielsen_Heuristiken_Rescue_Ready.pdf)
+</td>
+</tr>
+<tr>
+<td>O7</td>
+<td>The authors’ interface shall be highly usable.</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Nielsen Heuristiken Authoringtool](uploads/e4b580f9ea2be5d4562ae3a78fe23bb5/Nielsen_Heuristiken_Authoringtool.pdf)
+</td>
+</tr>
+<tr>
+<td>O8</td>
+<td>Users can become friends and friends can view theirs friends’ profile page.</td>
+<td>
+
+* [x]  
+</td>
+<td>Jannis</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>O9</td>
+<td>Friends can send each other messages.</td>
+<td>
+
+* [x]  
+</td>
+<td>Jannis</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>O10</td>
+<td>Game mechanics extension 1</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Timer](Requirements/Game%20Mechanic%20Extension%201)
+</td>
+</tr>
+<tr>
+<td>O11</td>
+<td>Game mechanics extension 2</td>
+<td>
+
+* [x]  
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+[Joker](Requirements/Game%20Mechanic%20Extension%202)
+</td>
+</tr>
+</table>
 
