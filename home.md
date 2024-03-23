@@ -23,5 +23,5 @@
 | O9     | Friends can send each other messages.                                                     | <ul><li>- [X] </li></ul> |                   |           |  |
 | O10    | Game mechanics extension 1                                                                | <ul><li>- [X] </li></ul> |                   |           | [Timer](Requirements/Game Mechanic Extension 1) |
 | O11    | Game mechanics extension 2                                                                | <ul><li>- [X] </li></ul> |                   |           | [Joker](Requirements/Game Mechanic Extension 2) |
-| O13   
+
 
