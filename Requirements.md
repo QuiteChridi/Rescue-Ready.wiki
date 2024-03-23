@@ -18,7 +18,7 @@
 ## O2 Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.
 - [Class Diagrams](Requirements/Class-Diagrams)
 - [Entity-Relationship Diagram](Requirements/ER-Diagram)
-- 
+- [Figma Design Progress](Requirements/Figma Design Progress)
 ## O3 Application documentation, i.e., a user manual and JavaDoc code documentation.
 ## O4 High code quality, i.e., high reusability, modifiability, and modularity.
 - [Documentation of Code Quality](Requirements/Why our code is super clean)
