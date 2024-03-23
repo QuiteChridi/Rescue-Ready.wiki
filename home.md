@@ -1,6 +1,19 @@
 # How to start the Application
 
 ## Web Interface
+**Prerequisites**
+- Connection to the Network of the University of Würzburg (mandatory)
+- IntelliJ IDEA (recommended)
+- SDK - Amazon Coretto version 11.0.21 (recommended)
+
+**How to start**
+1. clone the /01-group/play-server/repository
+2. open the Project using IntelliJ IDEA
+3. Select "Import project from external model" then select "sbt"
+4. Select an SDK (Amazon Coretto version 11.0.21 recommended) and create the project
+5. Open the SBT shell and type "run"
+6. The application is started at [http://localhost:9000/](http://localhost:9000/)
+7. Please note, that you need to be connected to the Network of the University of Würzburg, either directly or via VPN. The application will not be able to connect to the Database and therefore **will not run** otherwise.
 
 ## Authors Interface
 
