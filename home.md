@@ -34,6 +34,8 @@
 ## O8 Users can become friends and friends can view theirs friends’ profile page.
 ## O9 Friends can send each other messages.
 ## O10 Game mechanics extension 1
+- [Timer](Requirements/Game Mechanic Extension 1)
 ## O11 Game mechanics extension 2
+- [Joker](Requirements/Game Mechanic Extension 2)
 ## ~~O12 Game mechanics extension 3~~
 ## O13 Author interface extension 1
