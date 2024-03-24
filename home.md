@@ -16,7 +16,9 @@
 4. select an SDK (Amazon Coretto version 11.0.21 recommended) and create the project
 5. open the SBT shell and type "run"
 6. the application is started at [http://localhost:9000/](http://localhost:9000/)
-7. please note, that you need to be connected to the Network of the University of Würzburg, either directly or via VPN. The application will not be able to connect to the Database and therefore **will not run** otherwise.
+7. You may now use the credentials "admin", "admin" to log in. 
+8. please note, that you need to be connected to the Network of the University of Würzburg, either directly or via VPN. The application will not be able to connect to the Database and therefore **will not run** otherwise.
+
 
 ## Authors Interface
 
