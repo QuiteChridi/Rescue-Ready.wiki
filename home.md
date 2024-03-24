@@ -302,5 +302,23 @@
 [Joker](Requirements/Game%20Mechanic%20Extension%202)
 </td>
 </tr>
+
+<tr>
+<td>O13</td>
+<td>Author interface extension 1</td>
+<td>
+
+* [x]  
+</td>
+<td>Moritz</td>
+<td>
+
+</td>
+<td>
+
+[Stats tab](Stats Tab)
+</td>
+</tr>
+
 </table>
 
