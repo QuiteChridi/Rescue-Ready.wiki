@@ -142,6 +142,18 @@
 [Video](Requirements/Video)
 </td>
 </tr>
+
+<tr>
+<td>O1</td>
+<td>Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.</td>
+<td>
+
+* [ ]  
+</td>
+<td></td>
+<td>
+</td>
+<td>
 <tr>
 <td>O2</td>
 <td>Documentation of the architecture and interface design process, i.e., analog or digital interface mockups and class diagrams of both applications as well as an entity relationship diagram describing the database.</td>
@@ -301,6 +313,21 @@
 <td>
 
 [Joker](Requirements/Game%20Mechanic%20Extension%202)
+</td>
+</tr>
+
+<td>O12</td>
+<td> Game mechanics extension 3</td>
+<td>
+
+* [ ]  
+</td>
+<td></td>
+<td>
+
+</td>
+<td>
+
 </td>
 </tr>
 
