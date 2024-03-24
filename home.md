@@ -149,13 +149,14 @@
 
 * [x]  
 </td>
-<td>Anton, Christoph, Mortiz, Nicolas</td>
+<td>Christoph, Nicolas</td>
 <td>
 
 </td>
 <td>
-
-[Class Diagrams](Requirements/Class-Diagrams), [Entity-Relationship Diagram](Requirements/ER-Diagram), [Figma Design Progress](Requirements/Figma%20Design%20Progress)
+[Class Diagrams](Requirements/Class-Diagrams),
+[Entity-Relationship Diagram](Requirements/ER-Diagram),
+ [Figma Design Progress](Requirements/Figma%20Design%20Progress)
 </td>
 </tr>
 <tr>
@@ -213,7 +214,7 @@
 
 * [x]  
 </td>
-<td>Christoph, Moritz</td>
+<td>Moritz</td>
 <td>
 
 </td>
@@ -229,7 +230,7 @@
 
 * [x]  
 </td>
-<td>Anton, Moritz</td>
+<td>Moritz</td>
 <td>
 
 </td>
@@ -245,7 +246,7 @@
 
 * [x]  
 </td>
-<td>Jannis, Nicolas</td>
+<td>Jannis, Nicolas, Moritz</td>
 <td>
 
 </td>
@@ -293,7 +294,7 @@
 
 * [x]  
 </td>
-<td>Christoph</td>
+<td>Nicolas, Christoph</td>
 <td>
 
 </td>
