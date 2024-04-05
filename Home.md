@@ -2,22 +2,25 @@
 
 ## Web Interface
 
-**Prerequisites**
+# How to start the Application
 
-- Connection to the Network of the University of Würzburg (mandatory)
+**Prerequisites**
 - IntelliJ IDEA (recommended)
 - SDK - Amazon Coretto version 11.0.21 (recommended)
 
 **How to start**
 
-1. clone the /01-group/play-server/repository
+1. clone the repository
 2. open the Project using IntelliJ IDEA
 3. select "Import project from external model" then select "sbt"
 4. select an SDK (Amazon Coretto version 11.0.21 recommended) and create the project
 5. open the SBT shell and type "run"
 6. the application is started at [http://localhost:9000/](http://localhost:9000/)
-7. You may now use the credentials "admin", "admin" to log in. 
-8. please note, that you need to be connected to the Network of the University of Würzburg, either directly or via VPN. The application will not be able to connect to the Database and therefore **will not run** otherwise.
+7. You may now use the credentials "MaxMaxMustermann", "RescueReady" to log in or create a new Account, as you prefer. 
+8. please note, that the project uses a volatile in Memory Database for Demo purposes, therefore all changes made are not retained upon restarting the application.
+
+Note: Play may ask you to apply Database evolutions. If so click the "Apply Evolutions" button. This is used to ensure the correct state of the database.
+
 
 
 ## Authors Interface
@@ -29,7 +32,7 @@
 
 **How to start**
 
-1. clone the /01-group/authoringtool/repository
+1. clone the repository
 2. open the Project using IntelliJ IDEA
 3. select "Import project from external model" then select "sbt"
 4. open the SBT shell and type "run"
